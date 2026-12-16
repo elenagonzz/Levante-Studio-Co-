@@ -11,7 +11,7 @@ Abre http://localhost:8080. (También vale hacer doble clic en `index.html`, per
 1. Crea una cuenta en netlify.com.
 2. En "Sites" pulsa "Add new site" y luego "Deploy manually".
 3. Arrastra la carpeta `levante-studio-landing` entera.
-4. Entra en "Site configuration" > "Change site name" y escribe `levantestudio`. Quedará en https://levantestudio.netlify.app (si está cogido, prueba `levantestudio-co`).
+4. Entra en "Site configuration" > "Change site name" y escribe `levantestudio`. Quedará en https://levantestudioco.netlify.app (si está cogido, prueba `levantestudio-co`).
 5. Actualiza en `index.html` las URLs de `canonical`, `og:url` y `og:image` si el nombre es otro, y vuelve a subir la carpeta.
 6. En "Forms" comprueba que aparece el formulario "contacto". Envía uno de prueba. En "Forms > Notifications" activa el aviso por correo.
 7. Prueba la tarjeta en LinkedIn Post Inspector (linkedin.com/post-inspector) y pega la URL en tu perfil.
